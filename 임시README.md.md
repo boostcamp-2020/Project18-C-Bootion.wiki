@@ -8,12 +8,12 @@ temp
 
 ```
 .
-├── client
+├── client(front-end)
 │   ├── build
 │   ├── public
 │   └── src
 │
-├── server
+├── server(back-end)
 │   └── src
 │       ├── routes
 │       ├── controllers
