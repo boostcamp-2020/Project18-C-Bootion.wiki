@@ -11,7 +11,7 @@ temp
 | tech | stack |
 |:---:|:---:|
 | Lang | <img height="50" src="https://icongr.am/devicon/typescript-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/html5-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/css3-original.svg"/> |
-| Front End | <img height="50" src=""/>&nbsp;&nbsp;&nbsp; |
+| Front End | <img height="50" src="https://icongr.am/devicon/react-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/webpack-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src=""/>&nbsp;&nbsp;&nbsp; |
 | Back End | &nbsp;&nbsp;&nbsp; |
 | Production | 0 |
 | CI / CD | 0 |
