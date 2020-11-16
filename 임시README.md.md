@@ -10,7 +10,7 @@ temp
 
 | tech | stack |
 |:---:|:---:|
-| Lang | <img height="50" src="https://icongr.am/devicon/typescript-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/nodejs-original-wordmark.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/npm-original-wordmark.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://d33wubrfki0l68.cloudfront.net/204482ca413433c80cd14fe369e2181dd97a2a40/092e2/assets/img/logo.svg"/> |
+| Lang | <img height="50" src="https://icongr.am/devicon/typescript-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/nodejs-original-wordmark.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/npm-original-wordmark.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://d33wubrfki0l68.cloudfront.net/204482ca413433c80cd14fe369e2181dd97a2a40/092e2/assets/img/logo.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://prettier.io/icon.png"/> |
 | Front End | <img height="50" src="https://icongr.am/devicon/react-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://miro.medium.com/max/2000/1*0SkjAGdVWYe4ja5Qu4DeJg.jpeg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://raw.githubusercontent.com/emotion-js/emotion/master/emotion.png"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/webpack-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/babel-original.svg"/> |
 | Back End | <img height="50" src="https://icongr.am/devicon/express-original-wordmark.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src=""/> |
 | Production | 0 |
