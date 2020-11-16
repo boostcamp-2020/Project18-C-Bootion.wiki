@@ -15,7 +15,8 @@ temp
 
 </div>
 
-## 데모
+## 데모 🖥
+
 http://bootion.kro.kr/
 
 ## 기술 스택 ⚙️
