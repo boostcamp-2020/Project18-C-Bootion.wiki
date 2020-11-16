@@ -3,7 +3,16 @@
 # Bootion
 
 <div align="center">
+
 temp
+
+[![GitHub Open Issues](https://img.shields.io/github/issues-raw/boostcamp-2020/IssueTracker-16?color=green)](https://github.com/boostcamp-2020/IssueTracker-16/issues)
+[![GitHub Closed Issues](https://img.shields.io/github/issues-closed-raw/boostcamp-2020/IssueTracker-16?color=red)](https://github.com/boostcamp-2020/IssueTracker-16/issues)
+[![GitHub Open PR](https://img.shields.io/github/issues-pr-raw/boostcamp-2020/IssueTracker-16?color=green)](https://github.com/boostcamp-2020/IssueTracker-16/issues)
+[![GitHub Closed PR](https://img.shields.io/github/issues-pr-closed-raw/boostcamp-2020/IssueTracker-16?color=red)](https://github.com/boostcamp-2020/IssueTracker-16/issues)
+
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
 </div>
 
 ## 기술 스택 ⚙️
