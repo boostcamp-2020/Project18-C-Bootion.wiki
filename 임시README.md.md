@@ -59,5 +59,5 @@ http://bootion.kro.kr/
 ## 참여 개발자 🧑🏻‍💻
 
 ### 이소정 [@YiSoJeong](https://github.com/YiSoJeong)
-### 김남진 [@](https://github.com/)
+### 김남진 [@domino8788](https://github.com/domino8788)
 ### 시경덕 [@skid901](https://github.com/skid901)
