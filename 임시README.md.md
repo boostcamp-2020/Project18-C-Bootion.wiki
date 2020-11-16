@@ -11,7 +11,7 @@ temp
 | tech | stack |
 |:---:|:---:|
 | Lang | <img height="50" src="https://icongr.am/devicon/typescript-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/html5-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/css3-original.svg"/> |
-| Front End | <img height="50" src="https://icongr.am/devicon/react-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://raw.githubusercontent.com/emotion-js/emotion/master/emotion.png"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/webpack-original.svg"/>&nbsp;&nbsp;&nbsp; |
+| Front End | <img height="50" src="https://icongr.am/devicon/react-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://miro.medium.com/max/2000/1*0SkjAGdVWYe4ja5Qu4DeJg.jpeg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://raw.githubusercontent.com/emotion-js/emotion/master/emotion.png"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/webpack-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/babel-original.svg"/> |
 | Back End | &nbsp;&nbsp;&nbsp; |
 | Production | 0 |
 | CI / CD | 0 |
