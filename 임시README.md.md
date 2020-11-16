@@ -13,7 +13,7 @@ temp
 | Front End | 0 |
 | Back End | 0 |
 | CI / CD | 0 |
-| SCM | 0 |
+| SCM |  <img height="50" src="https://icongr.am/devicon/git-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/github-original.svg"/> |
 
 ## 프로젝트 구조 🗂
 
