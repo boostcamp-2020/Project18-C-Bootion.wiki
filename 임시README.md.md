@@ -10,8 +10,10 @@ temp
 
 | tech | stack |
 |:---:|:---:|
-| Front End | 0 |
-| Back End | 0 |
+| Lang | <img height="50" src="https://icongr.am/devicon/typescript-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/html5-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/css3-original.svg"/> |
+| Front End | <img height="50" src=""/>&nbsp;&nbsp;&nbsp; |
+| Back End | &nbsp;&nbsp;&nbsp; |
+| Production | 0 |
 | CI / CD | 0 |
 | SCM |  <img height="50" src="https://icongr.am/devicon/git-original.svg"/>&nbsp;&nbsp;&nbsp;<img height="50" src="https://icongr.am/devicon/github-original.svg"/> |
 
