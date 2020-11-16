@@ -7,7 +7,7 @@
 | Front End | 0 |
 | Back End | 0 |
 | CI / CD | 0 |
-| Source Code Management | 0 |
+| SCM | 0 |
 
 ## 프로젝트 구조 🗂
 
