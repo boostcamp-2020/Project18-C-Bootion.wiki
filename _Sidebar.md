@@ -1,4 +1,4 @@
-- [Home 🏠](https://github.com/boostcamp-2020/Project18-C-Bootion/wiki)
+### [Home 🏠](https://github.com/boostcamp-2020/Project18-C-Bootion/wiki)
 
 ## Project 🗂
 
