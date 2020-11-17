@@ -19,7 +19,7 @@ Welcome to the Project18-C-Bootion wiki!
 | 13 | [14][ds-12/14] | [15][ds-12/15] | [16][ds-12/16] | [17][ds-12/17] | [18][ds-12/18] | 19 | [Week 5][ps-5] |
 
 [ds-11/16]: #
-[ds-11/17]: #
+[ds-11/17]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Daily-Scrum-%F0%9F%8F%89#2020-11-17
 [ds-11/18]: #
 [ds-11/19]: #
 [ds-11/20]: #
@@ -69,7 +69,7 @@ Welcome to the Project18-C-Bootion wiki!
 | 13 | [14][wu-12/14] | [15][wu-12/15] | [16][wu-12/16] | [17][wu-12/17] | [18][wu-12/18] | 19 | [Week 5][rs-5] |
 
 [wu-11/16]: #
-[wu-11/17]: #
+[wu-11/17]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Wrap-Up-%F0%9F%8C%AF#2020-11-17
 [wu-11/18]: #
 [wu-11/19]: #
 [wu-11/20]: #
