@@ -1,6 +1,6 @@
 Welcome to the Project18-C-Bootion wiki!
 
-## Daily Scrum 🏉 & Peer Session 👀
+## Daily Scrum 🏉  /  Peer Session 👀
 
 ### 11 월
 
@@ -50,7 +50,7 @@ Welcome to the Project18-C-Bootion wiki!
 [ps-4]: #
 [ps-5]: #
 
-## Wrap Up 🌯 & Retrospective ✍️
+## Wrap Up 🌯  /  Retrospective ✍️
 
 ### 11 월
 
