@@ -6,9 +6,11 @@ Welcome to the Project18-C-Bootion wiki!
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 | Peer Session |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| | 16 | 17 | 18 | 19 | 20 | 21 | Week 1 |
+| | [16][ds-11/16] | 17 | 18 | 19 | 20 | 21 | Week 1 |
 | <span style="color:red">22</span> | 23 | 24 | 25 | 26 | 27 | 28 | Week 2 |
 | <span style="color:red">29</span> | 30 | | | | | | Week 3 |
+
+[ds-11/16]: #
 
 ### 12 월
 
