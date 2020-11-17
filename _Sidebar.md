@@ -3,8 +3,8 @@
 ## 🗂 Project
 
 - [📜 Team Ground Rule](https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Team-Ground-Rule-%F0%9F%93%9C)
-- [기능 명세서](#)
-- [API 명세서](#)
+- [🔩 기능 명세서](#)
+- [🕸 API 명세서](#)
 
 ## 🗓 Daily Meetings
 
