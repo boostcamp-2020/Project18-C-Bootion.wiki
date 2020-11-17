@@ -1,5 +1,3 @@
-임시README.md
-
 # Bootion
 
 <div align="center">
