@@ -20,7 +20,7 @@ Welcome to the Project18-C-Bootion wiki!
 
 [ds-11/16]: #
 [ds-11/17]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Daily-Scrum-%F0%9F%8F%89#2020-11-17
-[ds-11/18]: #
+[ds-11/18]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Daily-Scrum-%F0%9F%8F%89#2020-11-18
 [ds-11/19]: #
 [ds-11/20]: #
 [ds-11/23]: #
@@ -70,7 +70,7 @@ Welcome to the Project18-C-Bootion wiki!
 
 [wu-11/16]: #
 [wu-11/17]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Wrap-Up-%F0%9F%8C%AF#2020-11-17
-[wu-11/18]: #
+[wu-11/18]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Wrap-Up-%F0%9F%8C%AF#2020-11-18
 [wu-11/19]: #
 [wu-11/20]: #
 [wu-11/23]: #
