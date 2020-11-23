@@ -1,5 +1,5 @@
 ## 2020. 11. 20.
-*주간 회고로 대체*
+*[주간 회고로 대체](https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Retrospective-%E2%9C%8D%EF%B8%8F#2020-11-20)*
 
 
 ## 2020. 11. 19.
