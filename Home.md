@@ -72,7 +72,7 @@ Welcome to the Project18-C-Bootion wiki!
 [wu-11/17]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Wrap-Up-%F0%9F%8C%AF#2020-11-17
 [wu-11/18]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Wrap-Up-%F0%9F%8C%AF#2020-11-18
 [wu-11/19]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Wrap-Up-%F0%9F%8C%AF#2020-11-19
-[wu-11/20]: #
+[wu-11/20]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Wrap-Up-%F0%9F%8C%AF#2020-11-20
 [wu-11/23]: #
 [wu-11/24]: #
 [wu-11/25]: #
