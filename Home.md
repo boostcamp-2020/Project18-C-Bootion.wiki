@@ -44,7 +44,7 @@ Welcome to the Project18-C-Bootion wiki!
 [ds-12/17]: #
 [ds-12/18]: #
 
-[ps-1]: #
+[ps-1]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Peer-Session-%F0%9F%91%80#2020-11-20
 [ps-2]: #
 [ps-3]: #
 [ps-4]: #
