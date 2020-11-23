@@ -22,7 +22,7 @@ Welcome to the Project18-C-Bootion wiki!
 [ds-11/17]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Daily-Scrum-%F0%9F%8F%89#2020-11-17
 [ds-11/18]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Daily-Scrum-%F0%9F%8F%89#2020-11-18
 [ds-11/19]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Daily-Scrum-%F0%9F%8F%89#2020-11-19
-[ds-11/20]: #
+[ds-11/20]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Daily-Scrum-%F0%9F%8F%89#2020-11-20
 [ds-11/23]: #
 [ds-11/24]: #
 [ds-11/25]: #
