@@ -94,7 +94,7 @@ Welcome to the Project18-C-Bootion wiki!
 [wu-12/17]: #
 [wu-12/18]: #
 
-[rs-1]: #
+[rs-1]: https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Retrospective-%E2%9C%8D%EF%B8%8F#2020-11-20
 [rs-2]: #
 [rs-3]: #
 [rs-4]: #
