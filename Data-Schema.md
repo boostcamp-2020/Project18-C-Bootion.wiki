@@ -24,15 +24,15 @@ interface Block {
 interface Page {
 	id: string,
 	title: string,
-	blocks: Array<Block>
+	blockIdList: Array<string>
 }
 
 interface User {
 	id: string,
 	password: sting,
-	ownedPages: Array<Page>,
-	editablePages: Array<Page>,
-	readablePages: Array<Page>,
+	ownedPageIdList: Array<Page>,
+	editablePageIdList: Array<Page>,
+	readablePageIdList: Array<Page>,
 	oAuths: Array<OAuth>
 }
 
