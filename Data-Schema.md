@@ -26,4 +26,17 @@ interface Page {
 	title: string,
 	blocks: Array<Block>
 }
+
+interface User {
+	id: string,
+	password: sting,
+	ownedPages: Array<Page>,
+	editablePages: Array<Page>,
+	readablePages: Array<Page>,
+	oAuths: Array<OAuth>
+}
+
+interface OAuth {
+	...
+}
 ```
