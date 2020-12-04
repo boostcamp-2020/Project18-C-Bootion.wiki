@@ -5,7 +5,7 @@
 ## 2020. 12. 04.
 
 <details>
-<summary>피어세션 - J100 시경덕</summary>
+<summary>피어세션 - 시경덕</summary>
 
 ## 피어세션 참여 캠퍼
 
