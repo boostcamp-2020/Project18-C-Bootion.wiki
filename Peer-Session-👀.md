@@ -5,8 +5,6 @@
 <details>
 <summary>피어세션 - 시경덕</summary>
 
-# 12월 11일 4주차 피어세션
-
 ## 피어세션 참여 캠퍼
 > 자유프로젝트 A,B,C,D팀
 > Boostagram(인스타클론🚀 ), Duxit(보드게임🐥 ), Bootion(노션클론📝 ), Boostact(리액트클론🐟 )
