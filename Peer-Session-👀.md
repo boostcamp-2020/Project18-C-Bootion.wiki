@@ -13,10 +13,10 @@
 |:--------:|:--------:|:--------:|:--------:| :--------: |
 | 심재익🐟 | 지화영🐟 | 안샛별🐥 | 시경덕📝 | 이주현🚀 |
 
-- A팀 : https://github.com/boostcamp-2020/Project18-A-Boostagram
+- A팀 : https://github.com/boostcamp-2020/Project18-A-Boostagram/
 - B팀: https://github.com/boostcamp-2020/Project18-B-Web-Duxit/
 - C팀: https://github.com/boostcamp-2020/Project18-C-Bootion/
-- D팀: https://github.com/boostcamp-2020/Project18-D-WEB-Boostact
+- D팀: https://github.com/boostcamp-2020/Project18-D-WEB-Boostact/
 
 
 ## 프로젝트에 궁금한 점 질문
