@@ -15,3 +15,6 @@
 
 - [👀 Peer Session](https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Peer-Session-%F0%9F%91%80)
 - [✍️ Retrospective](https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Retrospective-%E2%9C%8D%EF%B8%8F)
+
+## Trouble Shooting
+- [⌨ Key Interaction](https://github.com/boostcamp-2020/Project18-C-Bootion/wiki/Bootion-Key-Interaction)
